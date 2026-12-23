@@ -10,7 +10,7 @@ Grit lives in your bar. Press it and a small card appears with a line from which
 
 This is the bit that matters, so it's first.
 
-Grit ships with a solid starter set (144 lines across 8 categories), but that's a **seed, not the product**. The real power is filling it with the lines that hit *you*: your own, the ones from people you rate, the one your old coach used to say that still gets you off the sofa. A motivation line lands hardest when it's yours.
+Grit ships with a solid starter set (112 lines across 8 categories), but that's a **seed, not the product**. The real power is filling it with the lines that hit *you*: your own, the ones from people you rate, the one your old coach used to say that still gets you off the sofa. A motivation line lands hardest when it's yours.
 
 So the intended way to use Grit is to add your own until the built-ins are the minority. Two ways to do that, below.
 
