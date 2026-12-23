@@ -1,6 +1,8 @@
-# Grit
+<h1 align="center">Grit</h1>
 
-A no-nonsense motivation plugin for Omarchy. Click it when you need a push, and it gives you one straight, honest line. No cheese, no fortune-cookie nonsense.
+<p align="center"><b>One straight, honest line when you need a push. No cheese, no fortune-cookie nonsense.</b></p>
+
+<p align="center"><sub>A motivation plugin for the <a href="https://omarchy.org">Omarchy</a> desktop · <a href="#install">Install</a> · <a href="#the-point-of-grit-make-it-yours">Add your own lines</a></sub></p>
 
 Grit lives in your bar. Press it and a small card appears with a line from whichever category you're in. The voice is firm and real, someone in your corner who actually wants you to move, not an inspirational poster.
 
@@ -71,7 +73,6 @@ omarchy plugin remove brooklynkray.grit
 ```
 
 Your own lines in `~/.local/state/omarchy/grit-custom.json` are left untouched on removal, so reinstalling picks them straight back up. Delete that file by hand if you want them gone too.
-
 
 ## Usage
 
